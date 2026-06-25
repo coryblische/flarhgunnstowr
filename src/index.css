@@ -1,0 +1,31 @@
+:root {
+  color-scheme: dark;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  line-height: 1.4;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #02060f;
+}
+
+button,
+input {
+  font: inherit;
+}
